@@ -1,0 +1,24 @@
+# SQL Sales Analysis Project
+
+This project analyzes sales transaction data using SQL to answer key business
+questions related to revenue performance, customer behavior, product demand,
+and operational risks.
+
+## Objectives
+- Analyze total revenue and revenue trends over time
+- Identify top-performing products and categories
+- Understand customer purchasing behavior
+- Evaluate cancellations and payment method risks
+- Provide data-driven recommendations for business growth
+
+## Tools Used
+- SQL (SQL Server)
+- GitHub
+
+## Project Structure
+- sql_queries/ → Contains all SQL queries used for analysis
+- documentation/ → Contains detailed business insights and findings
+
+## Key Deliverables
+- SQL queries answering real business questions
+- Written insights derived from the analysis

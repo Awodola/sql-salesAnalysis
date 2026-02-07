@@ -1,0 +1,142 @@
+Sales Insights & Analysis
+1. Total Revenue
+
+Total revenue from completed orders between the first and last transaction dates: calculated from the dataset.
+
+This gives a clear picture of realized sales for the period analyzed.
+
+2. Revenue Trends
+2.1 Monthly Trend
+
+Sales declined by 4% in the second month.
+
+The last month shows a 97% drop, indicating either seasonal effect, operational issues, or incomplete data coverage.
+
+2.2 Daily Trend
+
+Daily revenue fluctuates within each month.
+
+Certain days show sharp spikes or drops, suggesting specific days may drive higher sales or face operational gaps.
+
+3. Product Revenue Performance
+
+Top revenue-generating product: Refrigerator → 31.99% of total completed-order revenue.
+
+High-frequency, low-revenue products: Smartwatches, Running Shoes, Books.
+
+These products sell often but contribute below-average revenue, indicating opportunities for pricing review or bundling strategies.
+
+4. Category Performance
+
+Top category: Electronics → 53.29% of total revenue.
+
+Clothing has high demand (quantity sold) but low revenue, suggesting lower price points or smaller order values.
+
+5. Top 5 Products Contribution
+
+The top 5 products account for 93.36% of total revenue.
+
+Remaining products collectively contribute only 6.63%, showing heavy revenue concentration among few products.
+
+6. Customer Analysis
+6.1 Top Customers by Spending
+
+Emma Clark, John Doe, and Oliver Wilson are the top spenders → ~55.87% of total revenue.
+
+Indicates high concentration of revenue among a few repeat customers.
+
+6.2 Repeat vs. One-time Buyers
+
+Most customers have multiple completed orders.
+
+Emma Clark has 16 orders; David Lee has 3 orders.
+
+Shows a strong base of repeat buyers.
+
+6.3 Average Order Value (AOV)
+
+Calculated as: Total Spending ÷ Number of Orders per Customer.
+
+Helps identify high-value customers and optimize marketing for them.
+
+7. Location Insights
+7.1 Revenue by Location
+
+Miami: highest revenue → 13.19% of total revenue.
+
+Los Angeles: high revenue efficiency → 12.84% from only 7 completed orders.
+
+7.2 High Order Volume, Low Revenue
+
+Dallas and Boston: high order counts (10 orders each) but relatively low revenue.
+
+Suggests these locations have many low-value orders.
+
+8. Product Demand & Sales Volume
+8.1 Highest Quantities Sold
+
+Smartphone and Smartwatch lead in quantities sold.
+
+8.2 Categories with High Demand, Low Revenue
+
+Clothing: highest quantity sold but low total revenue (1,400).
+
+Indicates strong demand but lower-priced items.
+
+8.3 High-Priced, Low-Volume Products
+
+Washing Machine: high price, low sales volume.
+
+Premium items may need targeted marketing to improve sales.
+
+9. Order Status Analysis
+9.1 Order Completion Breakdown
+
+Completed: 35.02%
+
+Pending: 34.00%
+
+Cancelled: 30.80%
+
+Almost a third of orders fail or are pending, highlighting operational or customer issues.
+
+9.2 Cancellation Rates by Product & Category
+
+Home Appliances and Clothing have higher cancellation rates.
+
+Products: Washing Machine, Jeans, Headphones → high cancellations.
+
+Suggests possible issues with pricing, product fit, or customer expectations.
+
+9.3 Revenue Lost to Cancellations
+
+Revenue at risk due to cancelled orders: 65,030.
+
+10. Payment Method Insights
+10.1 Most Used Payment Method
+
+PayPal → 34.09% of completed orders.
+
+Indicates dominant customer preference.
+
+10.2 Revenue by Payment Method
+
+PayPal → highest revenue contributor → 39.73% of total revenue.
+
+10.3 Failure Rate by Payment Method
+
+Debit cards have the highest cancellation rate.
+
+Suggests some payment methods are more prone to failed transactions.
+
+11. Business Recommendations
+
+Focus marketing on high-revenue locations (Miami, Los Angeles).
+
+Review pricing or bundling for high-frequency, low-revenue products.
+
+Investigate high cancellation categories (Home Appliances, Clothing) and products (Washing Machine, Jeans, Headphones).
+
+Optimize payment methods with higher completion rates.
+
+Explore ways to increase sales for premium products like Washing Machines.
